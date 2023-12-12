@@ -1,6 +1,5 @@
 ## GIT
-- Скопировать на свой компьютер репозиторий из [github.com](http://github.com/)
-
+- Скопировать на свой компьютер репозиторий из github.com
 ```bash
 git clone https://github.com/training-of-new-employees/qon
 ```
@@ -43,7 +42,7 @@ git log
 git log -n 4 # -n 4 - для просмотра последних 4-х коммитов 
 ```
 
-- Подтянуть из удалённого репозитория (из [github.com](http://github.com/)) актуальную версию текущей ветки
+- Подтянуть из удалённого репозитория (из github.com) актуальную версию текущей ветки
 
 ```bash
 git pull
